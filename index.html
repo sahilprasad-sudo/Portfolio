@@ -27,11 +27,10 @@
       </a>
 
       <ul class="nav-links">
-        <li><a href="#top" class="active">Overview</a></li>
-        <li><a href="#crypto-showcase">Crypto iOS App</a></li>
+        <li><a href="#top" class="active">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#code-architecture">Swift Architecture</a></li>
-        <li><a href="#skills">Tech Arsenal</a></li>
-        <li><a href="#projects">Projects &amp; Slots</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
@@ -311,140 +310,6 @@
     </section>
 
     <!-- ======================================================================
-         SECTION 2: INSIDE THE CRYPTO APP ARCHITECTURE + XCODE CODE INSPECTOR
-         ====================================================================== -->
-    <section class="section-container" id="code-architecture">
-      <div class="section-header">
-        <div class="eyebrow">Engineered in Swift &amp; SwiftUI</div>
-        <h2 class="section-title">Inside the Crypto iOS Architecture.</h2>
-        <p class="section-subtitle">
-          Built from the ground up across 36 modular Swift files using MVVM, reactive Combine publishers, multi-chain parallel aggregation, and statutory Indian VDA tax math.
-        </p>
-      </div>
-
-      <!-- 3 Architectural Pillar Cards -->
-      <div class="feature-showcase-grid">
-        <article class="apple-card">
-          <div class="card-icon-wrap">⚡</div>
-          <h3>Reactive Combine Market Engine</h3>
-          <p>
-            Streams top 250 coins in INR from CoinGecko with 7-day sparklines. Uses a 5-way <code>Publishers.CombineLatest4</code> pipeline in <code>HomeViewModel</code> for zero-latency search, category filtering, watchlist persistence, and gesture-scrubbed <code>GeometryReader</code> charts.
-          </p>
-          <div class="file-tag-list">
-            <span class="file-chip">HomeViewModel.swift</span>
-            <span class="file-chip">CoinDetailView.swift</span>
-            <span class="file-chip">CryptoNewsDataService.swift</span>
-          </div>
-        </article>
-
-        <article class="apple-card">
-          <div class="card-icon-wrap">⛓</div>
-          <h3>GoldRush Multi-Chain Wallet Indexer</h3>
-          <p>
-            Aggregates live on-chain token balances in INR across Ethereum, Polygon, BNB Chain, Arbitrum, Optimism, Base, Avalanche, Solana, and Bitcoin using <code>Publishers.MergeMany</code>, auto-detecting wallet address formats with a 20-minute persistent cache.
-          </p>
-          <div class="file-tag-list">
-            <span class="file-chip">GoldRushPortfolioService.swift</span>
-            <span class="file-chip">PortfolioView.swift</span>
-            <span class="file-chip">PortfolioAssetModel.swift</span>
-          </div>
-        </article>
-
-        <article class="apple-card">
-          <div class="card-icon-wrap">🇮🇳</div>
-          <h3>India VDA Tax &amp; 1% TDS Simulator</h3>
-          <p>
-            Implements Indian Income Tax Act <strong>Section 115BBH</strong> (30% flat tax + 4% Health &amp; Education Cess = 31.2% effective rate, strictly isolating non-offsettable losses) and <strong>Section 194S</strong> (1% TDS on INR Spot, Crypto-to-Crypto swaps &amp; P2P transfers).
-          </p>
-          <div class="file-tag-list">
-            <span class="file-chip">VDATaxViewModel.swift</span>
-            <span class="file-chip">VDATaxEstimatorView.swift</span>
-            <span class="file-chip">VDATaxModel.swift</span>
-          </div>
-        </article>
-      </div>
-
-      <!-- Interactive Xcode Swift Source Code Explorer -->
-      <div class="xcode-window">
-        <div class="xcode-titlebar">
-          <div style="display:flex;align-items:center;gap:14px;">
-            <div class="window-dots">
-              <span class="win-dot red"></span>
-              <span class="win-dot yellow"></span>
-              <span class="win-dot green"></span>
-            </div>
-            <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-secondary);" id="xcodeFilePath">
-              Crypto/Core/Home/ViewModels/HomeViewModel.swift
-            </span>
-          </div>
-
-          <div class="xcode-tabs">
-            <button class="xcode-tab active" data-file="HomeViewModel.swift" onclick="selectSwiftFile('HomeViewModel.swift')">HomeViewModel.swift</button>
-            <button class="xcode-tab" data-file="GoldRushPortfolioService.swift" onclick="selectSwiftFile('GoldRushPortfolioService.swift')">GoldRushPortfolioService.swift</button>
-            <button class="xcode-tab" data-file="VDATaxViewModel.swift" onclick="selectSwiftFile('VDATaxViewModel.swift')">VDATaxViewModel.swift</button>
-            <button class="xcode-tab" data-file="CoinDetailView.swift" onclick="selectSwiftFile('CoinDetailView.swift')">CoinDetailView.swift</button>
-          </div>
-
-          <span style="font-size:0.72rem;color:var(--accent-teal);font-family:var(--font-mono);" id="xcodeFileMeta">
-            178 lines • Combine Reactive Pipeline
-          </span>
-        </div>
-
-        <div class="xcode-body">
-          <aside class="xcode-sidebar">
-            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:8px;">
-              Crypto.xcodeproj (36 Swift Files)
-            </div>
-            <div class="tree-folder">📂 Core / Home</div>
-            <div class="tree-file active" data-file="HomeViewModel.swift" onclick="selectSwiftFile('HomeViewModel.swift')">
-              <span>HomeViewModel.swift</span><span>M</span>
-            </div>
-            <div class="tree-file" data-file="CoinDetailView.swift" onclick="selectSwiftFile('CoinDetailView.swift')">
-              <span>CoinDetailView.swift</span><span>V</span>
-            </div>
-            <div class="tree-folder">📂 Services / Web3</div>
-            <div class="tree-file" data-file="GoldRushPortfolioService.swift" onclick="selectSwiftFile('GoldRushPortfolioService.swift')">
-              <span>GoldRushPortfolioService.swift</span><span>S</span>
-            </div>
-            <div class="tree-folder">📂 Core / Tax (India VDA)</div>
-            <div class="tree-file" data-file="VDATaxViewModel.swift" onclick="selectSwiftFile('VDATaxViewModel.swift')">
-              <span>VDATaxViewModel.swift</span><span>M</span>
-            </div>
-          </aside>
-
-          <div class="xcode-editor">
-            <pre id="xcodeCodeBlock"></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 3: SAHIL PRASAD'S TECHNICAL ARSENAL (ALL 12 REQUESTED SKILLS)
-         ====================================================================== -->
-    <section class="section-container" id="skills">
-      <div class="section-header">
-        <div class="eyebrow">Full-Spectrum Engineering</div>
-        <h2 class="section-title">Technical Arsenal.</h2>
-        <p class="section-subtitle">
-          Combining native iOS &amp; <strong>App Store Connect</strong> delivery with <strong>Firebase</strong>, <strong>Data Structures &amp; Algorithms</strong>, <strong>System Design</strong>, <strong>React, JavaScript, HTML, CSS, Tailwind</strong>, <strong>Node.js/Express</strong>, <strong>Generative AI</strong>, and <strong>Git &amp; GitHub</strong>.
-        </p>
-      </div>
-
-      <div class="skills-filter-bar">
-        <button class="skill-filter-btn active" data-cat="all" onclick="renderSkillsGrid('all')">All Domains</button>
-        <button class="skill-filter-btn" data-cat="ios" onclick="renderSkillsGrid('ios')"> iOS, Swift &amp; App Store</button>
-        <button class="skill-filter-btn" data-cat="backend" onclick="renderSkillsGrid('backend')">🔥 Firebase &amp; Node/MongoDB</button>
-        <button class="skill-filter-btn" data-cat="cs" onclick="renderSkillsGrid('cs')">🧠 DSA &amp; System Design</button>
-        <button class="skill-filter-btn" data-cat="web" onclick="renderSkillsGrid('web')">🌐 React, JS, HTML &amp; CSS</button>
-        <button class="skill-filter-btn" data-cat="ai" onclick="renderSkillsGrid('ai')">✨ Generative AI &amp; Python</button>
-        <button class="skill-filter-btn" data-cat="tools" onclick="renderSkillsGrid('tools')">🔧 Git &amp; GitHub</button>
-      </div>
-
-      <div class="skills-bento-grid" id="skillsBentoGrid"></div>
-    </section>
-
-    <!-- ======================================================================
          SECTION 4: PROJECTS SHOWCASE & EXPANDABLE FUTURE PROJECT SLOTS
          ====================================================================== -->
     <section class="section-container" id="projects">
@@ -606,6 +471,140 @@
         </article>
 
       </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: INSIDE THE CRYPTO APP ARCHITECTURE + XCODE CODE INSPECTOR
+         ====================================================================== -->
+    <section class="section-container" id="code-architecture">
+      <div class="section-header">
+        <div class="eyebrow">Engineered in Swift &amp; SwiftUI</div>
+        <h2 class="section-title">Inside the Crypto iOS Architecture.</h2>
+        <p class="section-subtitle">
+          Built from the ground up across 36 modular Swift files using MVVM, reactive Combine publishers, multi-chain parallel aggregation, and statutory Indian VDA tax math.
+        </p>
+      </div>
+
+      <!-- 3 Architectural Pillar Cards -->
+      <div class="feature-showcase-grid">
+        <article class="apple-card">
+          <div class="card-icon-wrap">⚡</div>
+          <h3>Reactive Combine Market Engine</h3>
+          <p>
+            Streams top 250 coins in INR from CoinGecko with 7-day sparklines. Uses a 5-way <code>Publishers.CombineLatest4</code> pipeline in <code>HomeViewModel</code> for zero-latency search, category filtering, watchlist persistence, and gesture-scrubbed <code>GeometryReader</code> charts.
+          </p>
+          <div class="file-tag-list">
+            <span class="file-chip">HomeViewModel.swift</span>
+            <span class="file-chip">CoinDetailView.swift</span>
+            <span class="file-chip">CryptoNewsDataService.swift</span>
+          </div>
+        </article>
+
+        <article class="apple-card">
+          <div class="card-icon-wrap">⛓</div>
+          <h3>GoldRush Multi-Chain Wallet Indexer</h3>
+          <p>
+            Aggregates live on-chain token balances in INR across Ethereum, Polygon, BNB Chain, Arbitrum, Optimism, Base, Avalanche, Solana, and Bitcoin using <code>Publishers.MergeMany</code>, auto-detecting wallet address formats with a 20-minute persistent cache.
+          </p>
+          <div class="file-tag-list">
+            <span class="file-chip">GoldRushPortfolioService.swift</span>
+            <span class="file-chip">PortfolioView.swift</span>
+            <span class="file-chip">PortfolioAssetModel.swift</span>
+          </div>
+        </article>
+
+        <article class="apple-card">
+          <div class="card-icon-wrap">🇮🇳</div>
+          <h3>India VDA Tax &amp; 1% TDS Simulator</h3>
+          <p>
+            Implements Indian Income Tax Act <strong>Section 115BBH</strong> (30% flat tax + 4% Health &amp; Education Cess = 31.2% effective rate, strictly isolating non-offsettable losses) and <strong>Section 194S</strong> (1% TDS on INR Spot, Crypto-to-Crypto swaps &amp; P2P transfers).
+          </p>
+          <div class="file-tag-list">
+            <span class="file-chip">VDATaxViewModel.swift</span>
+            <span class="file-chip">VDATaxEstimatorView.swift</span>
+            <span class="file-chip">VDATaxModel.swift</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interactive Xcode Swift Source Code Explorer -->
+      <div class="xcode-window">
+        <div class="xcode-titlebar">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div class="window-dots">
+              <span class="win-dot red"></span>
+              <span class="win-dot yellow"></span>
+              <span class="win-dot green"></span>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-secondary);" id="xcodeFilePath">
+              Crypto/Core/Home/ViewModels/HomeViewModel.swift
+            </span>
+          </div>
+
+          <div class="xcode-tabs">
+            <button class="xcode-tab active" data-file="HomeViewModel.swift" onclick="selectSwiftFile('HomeViewModel.swift')">HomeViewModel.swift</button>
+            <button class="xcode-tab" data-file="GoldRushPortfolioService.swift" onclick="selectSwiftFile('GoldRushPortfolioService.swift')">GoldRushPortfolioService.swift</button>
+            <button class="xcode-tab" data-file="VDATaxViewModel.swift" onclick="selectSwiftFile('VDATaxViewModel.swift')">VDATaxViewModel.swift</button>
+            <button class="xcode-tab" data-file="CoinDetailView.swift" onclick="selectSwiftFile('CoinDetailView.swift')">CoinDetailView.swift</button>
+          </div>
+
+          <span style="font-size:0.72rem;color:var(--accent-teal);font-family:var(--font-mono);" id="xcodeFileMeta">
+            178 lines • Combine Reactive Pipeline
+          </span>
+        </div>
+
+        <div class="xcode-body">
+          <aside class="xcode-sidebar">
+            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:8px;">
+              Crypto.xcodeproj (36 Swift Files)
+            </div>
+            <div class="tree-folder">📂 Core / Home</div>
+            <div class="tree-file active" data-file="HomeViewModel.swift" onclick="selectSwiftFile('HomeViewModel.swift')">
+              <span>HomeViewModel.swift</span><span>M</span>
+            </div>
+            <div class="tree-file" data-file="CoinDetailView.swift" onclick="selectSwiftFile('CoinDetailView.swift')">
+              <span>CoinDetailView.swift</span><span>V</span>
+            </div>
+            <div class="tree-folder">📂 Services / Web3</div>
+            <div class="tree-file" data-file="GoldRushPortfolioService.swift" onclick="selectSwiftFile('GoldRushPortfolioService.swift')">
+              <span>GoldRushPortfolioService.swift</span><span>S</span>
+            </div>
+            <div class="tree-folder">📂 Core / Tax (India VDA)</div>
+            <div class="tree-file" data-file="VDATaxViewModel.swift" onclick="selectSwiftFile('VDATaxViewModel.swift')">
+              <span>VDATaxViewModel.swift</span><span>M</span>
+            </div>
+          </aside>
+
+          <div class="xcode-editor">
+            <pre id="xcodeCodeBlock"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: SAHIL PRASAD'S TECHNICAL ARSENAL (ALL 12 REQUESTED SKILLS)
+         ====================================================================== -->
+    <section class="section-container" id="skills">
+      <div class="section-header">
+        <div class="eyebrow">Full-Spectrum Engineering</div>
+        <h2 class="section-title">Technical Arsenal.</h2>
+        <p class="section-subtitle">
+          Combining native iOS &amp; <strong>App Store Connect</strong> delivery with <strong>Firebase</strong>, <strong>Data Structures &amp; Algorithms</strong>, <strong>System Design</strong>, <strong>React, JavaScript, HTML, CSS, Tailwind</strong>, <strong>Node.js/Express</strong>, <strong>Generative AI</strong>, and <strong>Git &amp; GitHub</strong>.
+        </p>
+      </div>
+
+      <div class="skills-filter-bar">
+        <button class="skill-filter-btn active" data-cat="all" onclick="renderSkillsGrid('all')">All Domains</button>
+        <button class="skill-filter-btn" data-cat="ios" onclick="renderSkillsGrid('ios')"> iOS, Swift &amp; App Store</button>
+        <button class="skill-filter-btn" data-cat="backend" onclick="renderSkillsGrid('backend')">🔥 Firebase &amp; Node/MongoDB</button>
+        <button class="skill-filter-btn" data-cat="cs" onclick="renderSkillsGrid('cs')">🧠 DSA &amp; System Design</button>
+        <button class="skill-filter-btn" data-cat="web" onclick="renderSkillsGrid('web')">🌐 React, JS, HTML &amp; CSS</button>
+        <button class="skill-filter-btn" data-cat="ai" onclick="renderSkillsGrid('ai')">✨ Generative AI &amp; Python</button>
+        <button class="skill-filter-btn" data-cat="tools" onclick="renderSkillsGrid('tools')">🔧 Git &amp; GitHub</button>
+      </div>
+
+      <div class="skills-bento-grid" id="skillsBentoGrid"></div>
     </section>
 
     <!-- ======================================================================
