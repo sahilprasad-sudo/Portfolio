@@ -359,7 +359,7 @@ const SWIFT_FILES = {
   }
 };
 
-// 5. Sahil Prasad's 12 Technical Skills Data
+// 5. Sahil Prasad's Technical Skills Data
 const SAHIL_SKILLS = [
   {
     name: "Swift & SwiftUI",
@@ -367,79 +367,79 @@ const SAHIL_SKILLS = [
     badge: "Primary Stack",
     level: 96,
     span2: true,
-    desc: " Declarative SwiftUI interfaces, custom GeometryReader charts, matchedGeometryEffect transitions, Combine reactive streams, and Haptic feedback systems."
+    desc: "Declarative SwiftUI interfaces, @Observable & MVVM state, custom GeometryReader charts, Combine reactive streams, Speech Recognition, and App Store shipping."
   },
   {
-    name: "iOS Architecture (MVVM)",
+    name: "App Store Connect & iOS Release",
     category: "ios",
-    badge: "Mobile Core",
-    level: 95,
+    badge: "Production",
+    level: 93,
     span2: false,
-    desc: "Clean separation of Views, ViewModels, and Services (CoinDataService, GoldRushPortfolioService, VDATaxViewModel) with persistent caching."
+    desc: "End-to-end iOS deployment, provisioning, TestFlight distribution, App Review Guideline compliance, and live App Store releases (Go Trip & SproutUp)."
   },
   {
-    name: "DSA in Java",
-    category: "cs",
-    badge: "Algorithms",
+    name: "Firebase (Auth, Firestore & Storage)",
+    category: "backend",
+    badge: "Cloud & BaaS",
     level: 92,
     span2: false,
-    desc: "Strong command over Trees, Graphs, Dynamic Programming, Heaps, Tries, and complexity-optimal problem solving in Java."
+    desc: "Real-time Firestore sync, Firebase Authentication, Storage media uploads, and cloud-backed social feeds in SproutUp."
+  },
+  {
+    name: "Data Structures & Algorithms (Java)",
+    category: "cs",
+    badge: "LeetCode • DSA",
+    level: 93,
+    span2: false,
+    desc: "Strong problem-solving in Java across Arrays, Prefix Sums, HashMaps, Trees, Graphs, and Dynamic Programming."
   },
   {
     name: "System Design",
     category: "cs",
     badge: "Architecture",
     level: 90,
-    span2: true,
-    desc: "Designing fault-tolerant distributed architectures, rate-limited API aggregators, 20-minute TTL caching layers, and multi-chain indexing pipelines."
+    span2: false,
+    desc: "Designing fault-tolerant architectures, JWT access/refresh token flows, rate-limited API aggregators, and 20-minute TTL caching layers."
   },
   {
-    name: "Generative AI",
+    name: "Generative AI & Python",
     category: "ai",
     badge: "AI Engineering",
     level: 91,
-    span2: false,
-    desc: "Building LLM-powered workflows, prompt engineering, RAG pipelines, intelligent code/financial assistants, and multi-modal integrations."
+    span2: true,
+    desc: "Building LLM pipelines with Gemini, OpenAI, and LangChain (PromptTemplate, JsonOutputParser), plus multimodal Vision scanning and Hinglish voice parsing."
   },
   {
-    name: "React",
+    name: "React (v19) & Vite",
     category: "web",
     badge: "Frontend UI",
-    level: 89,
+    level: 91,
     span2: false,
-    desc: "Component-driven SPAs, custom hooks, state management, and high-frame-rate interactive web applications."
+    desc: "Component-driven SPAs, React Router, Context API, memoization, API interceptors, and React Hook Form validation."
   },
   {
     name: "JavaScript (ES6+)",
     category: "web",
     badge: "Web Core",
-    level: 92,
+    level: 93,
     span2: false,
-    desc: "Asynchronous event loops, DOM orchestration, Canvas/SVG data visualization, and REST/Web3 API consumption."
+    desc: "Asynchronous event loops, DOM orchestration, Event Delegation, LocalStorage, and REST/Web3 API consumption."
   },
   {
-    name: "Tailwind CSS",
+    name: "HTML5, CSS3 & Tailwind CSS",
     category: "web",
-    badge: "Utility Styling",
-    level: 94,
-    span2: false,
-    desc: "Rapid utility-first design systems, dark-mode glassmorphism, responsive bento grids, and micro-interaction states."
-  },
-  {
-    name: "HTML5 & CSS3",
-    category: "web",
-    badge: "Web Standards",
+    badge: "UI & Styling",
     level: 95,
     span2: false,
-    desc: "Semantic accessible markup, CSS Grid/Flexbox layouts, keyframe animations, and Apple-inspired backdrop blur aesthetics."
+    desc: "Semantic markup, Tailwind CSS v4 utility systems, CSS Grid/Flexbox, dark-mode glassmorphism, and responsive layouts."
   },
   {
-    name: "Python",
-    category: "ai",
-    badge: "Backend & AI",
-    level: 88,
+    name: "Node.js, Express & MongoDB",
+    category: "backend",
+    badge: "Backend API",
+    level: 89,
     span2: false,
-    desc: "Data automation, scripting, backend API prototyping, and Generative AI model orchestration."
+    desc: "RESTful APIs with Express 5, Mongoose schemas, JWT authentication, bcryptjs hashing, cookie-parser, and Multer file uploads."
   },
   {
     name: "Git & GitHub",
@@ -447,7 +447,7 @@ const SAHIL_SKILLS = [
     badge: "Version Control",
     level: 94,
     span2: false,
-    desc: "Branching strategies, clean atomic commits, pull request workflows, code reviews, and CI/CD collaboration."
+    desc: "Branching strategies, clean atomic commits, pull request workflows, and repository management across iOS & full-stack projects."
   }
 ];
 
