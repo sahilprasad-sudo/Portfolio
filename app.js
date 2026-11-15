@@ -322,6 +322,8 @@ window.submitContactForm = function (e) {
   window.location.href = mailto;
 };
 
+window.copyTextWithToast = window.copyValue;
+
 document.addEventListener("DOMContentLoaded", () => {
   renderProjects("all");
   renderSkills("all");
