@@ -17,3 +17,13 @@ Portfolio/
 ├── traveller:privacy:index.html # Privacy policy page for Traveller app
 └── README.md
 ```
+
+## Local Preview
+
+Because the site uses static files with no bundler, any local HTTP server works:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `localhost:8000` in your browser.
