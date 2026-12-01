@@ -27,3 +27,7 @@ python3 -m http.server 8000
 ```
 
 Then open `localhost:8000` in your browser.
+
+## Deployment
+
+Pushes to the `main` branch are automatically published via **GitHub Pages**. The custom domain `sahilprasad.in` is configured through the `CNAME` file.
