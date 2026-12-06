@@ -7,3 +7,10 @@ Guidelines for keeping `index.html`, `styles.css`, and `app.js` cohesive and mai
 - Keep sections scannable with clear visual hierarchy.
 - Prefer CSS custom properties for colors, spacing, and typography tokens.
 - Maintain responsive layouts across desktop, tablet, and mobile viewports without horizontal overflow.
+
+## Accessibility Checklist
+
+- Ensure all interactive buttons and links have discernible text or `aria-label` attributes.
+- Maintain readable color contrast for body text and muted captions.
+- Support keyboard navigation and visible focus outlines.
+- Provide descriptive `alt` text for project screenshots and icons.
