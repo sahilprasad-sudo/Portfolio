@@ -12,3 +12,9 @@ Quick reference for updating portfolio content without introducing layout regres
 
 - `traveller:privacy:index.html` hosts the standalone privacy policy for the Traveller app.
 - Keep policy pages self-contained and verify direct URLs after any filename or routing change.
+
+## Pre-Publish Checks
+
+- Check desktop and mobile viewport rendering.
+- Confirm smooth scrolling, modal toggles, and interactive states in `app.js`.
+- Check the browser console for any 404 assets or runtime errors.
