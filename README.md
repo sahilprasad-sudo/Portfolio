@@ -31,3 +31,10 @@ Then open `localhost:8000` in your browser.
 ## Deployment
 
 Pushes to the `main` branch are automatically published via **GitHub Pages**. The custom domain `sahilprasad.in` is configured through the `CNAME` file.
+
+## Tech Stack
+
+- HTML5 for semantic structure
+- CSS3 for layout, theming, and responsive design
+- Vanilla JavaScript (`app.js`) for client-side interactivity
+- GitHub Pages with custom domain (`CNAME`)
