@@ -38,3 +38,8 @@ Pushes to the `main` branch are automatically published via **GitHub Pages**. Th
 - CSS3 for layout, theming, and responsive design
 - Vanilla JavaScript (`app.js`) for client-side interactivity
 - GitHub Pages with custom domain (`CNAME`)
+
+## Future Improvements
+
+- Add case study write-ups for flagship iOS apps (Matchday, Traveller).
+- Continue tightening Core Web Vitals and mobile accessibility.
