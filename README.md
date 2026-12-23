@@ -43,3 +43,10 @@ Pushes to the `main` branch are automatically published via **GitHub Pages**. Th
 
 - Add case study write-ups for flagship iOS apps (Matchday, Traveller).
 - Continue tightening Core Web Vitals and mobile accessibility.
+
+## Docs
+
+- [Design Notes](docs/DESIGN_NOTES.md)
+- [SEO Checklist](docs/SEO_CHECKLIST.md)
+- [Content Update Guide](docs/CONTENT_UPDATE_GUIDE.md)
+- [Changelog](CHANGELOG.md)
