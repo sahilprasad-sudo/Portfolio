@@ -46,41 +46,6 @@ const PROJECTS = [
       "FixtureStore.swift & FixtureService.swift — @Observable state, memory caching, parallel REST fetching, and local watchlist persistence.",
       "MatchDetailView.swift & PitchTacticsView.swift — Events, H2H, stats, lineups, team/player drill-downs, and interactive tactical pitch."
     ]
-  },
-  {
-    id: "gotrip",
-    index: "03",
-    featured: false,
-    categories: ["ios"],
-    status: "Live on App Store",
-    isLive: true,
-    title: "Go Trip — Native iOS Travel Companion",
-    summary:
-      "Production iOS application engineered in Swift & SwiftUI and shipped end-to-end through App Store Connect, complete with responsive native navigation, clean modular views, and App Review compliance.",
-    stack: ["Swift", "SwiftUI", "Xcode", "App Store Connect", "Git & GitHub"],
-    link: "https://apps.apple.com/us/app/gotrip/id6834304506",
-    linkLabel: "View on App Store ↗",
-    architecture: [
-      "Built modular SwiftUI views and view models for clean separation of concerns.",
-      "Managed provisioning, builds, metadata, and App Review Guideline 2.1 compliance via App Store Connect."
-    ]
-  },
-  {
-    id: "crypto",
-    index: "04",
-    featured: false,
-    categories: ["ios"],
-    status: "iOS Flagship",
-    isLive: false,
-    title: "Crypto — Multi-Chain INR Portfolio & India VDA Tax Suite",
-    summary:
-      "36-file SwiftUI & Combine application tracking 250+ live coins in INR with 7-day scrubbing charts, GoldRush multi-chain wallet aggregation across 9 networks, and an India VDA Tax Engine (Sec 115BBH 30% + 4% Cess & Sec 194S 1% TDS).",
-    stack: ["Swift", "SwiftUI", "Combine", "GoldRush Web3 API", "CoinGecko API", "MVVM"],
-    architecture: [
-      "HomeViewModel.swift — 5-way Publishers.CombineLatest4 pipeline for zero-latency search, sort, and watchlist.",
-      "GoldRushPortfolioService.swift — Parallel multi-chain balance aggregation via Publishers.MergeMany with 20-min TTL cache.",
-      "VDATaxViewModel.swift — Statutory Sec 115BBH & Sec 194S calculations with isolated loss pools and Buy Time Notes."
-    ]
   }
 ];
 
@@ -97,7 +62,7 @@ const SKILLS = [
     category: "ios",
     badge: "Release",
     level: 93,
-    desc: "End-to-end iOS deployment, TestFlight, App Review compliance, and live App Store releases (Go Trip & SproutUp)."
+    desc: "End-to-end iOS deployment, TestFlight, App Review compliance, and live App Store releases (SproutUp & Matchday)."
   },
   {
     name: "Firebase",
