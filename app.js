@@ -7,20 +7,29 @@ const PROJECTS = [
     id: "sproutup",
     index: "01",
     featured: true,
+    theme: "light",
     categories: ["ios", "ai"],
+    categoryLabel: "iOS • Generative AI • Firebase",
     status: "Live on App Store",
     isLive: true,
+    tagline: "Flagship AI Kitchen & Community App",
     title: "SproutUp — AI Kitchen, Pantry & Cooking Community",
     summary:
-      "Native SwiftUI iOS application combining an LCEL-style Generative AI chain (Gemini & OpenAI) for Hinglish voice/text parsing, multimodal grocery slip & fridge scanning, real-time Firebase Auth/Firestore/Storage sync, and a community cooking feed.",
-    stack: ["SwiftUI", "@Observable", "Firebase Auth/Firestore/Storage", "Gemini & OpenAI", "Speech Recognition", "App Store Connect"],
+      "Native SwiftUI iOS app combining an LCEL-style Generative AI chain (Gemini & OpenAI) for Hinglish voice/text parsing, multimodal grocery slip & fridge scanning, real-time Firebase sync, and a social cooking feed.",
+    stack: ["SwiftUI", "@Observable", "Firebase Auth", "Firestore & Storage", "Gemini & OpenAI", "Speech (en-IN)", "App Store Connect"],
     link: "https://apps.apple.com/us/app/sproutup/id6834938763",
     linkLabel: "View on App Store ↗",
+    keyFeatures: [
+      "Understands natural Hinglish voice & text inputs using on-device AVFoundation + Speech Recognition",
+      "Multimodal Vision scanning turns grocery slips and fridge photos directly into structured pantry items",
+      "Real-time cloud sync across auth, shopping lists, cooking posts, likes, comments & media uploads"
+    ],
+    pipeline: "Voice / Image Input → PromptTemplate → ChatModel → JsonOutputParser → Firestore",
     highlights: [
-      { label: "AI Pipeline", value: "PromptTemplate → ChatModel → JsonOutputParser" },
-      { label: "Voice Input", value: "AVFoundation + Speech (en-IN)" },
-      { label: "Cloud Sync", value: "Firebase Auth, Firestore & Storage" },
-      { label: "Distribution", value: "App Store Connect (Live)" }
+      { label: "Architecture", value: "SwiftUI + @Observable" },
+      { label: "AI Stack", value: "Gemini & OpenAI LCEL Chain" },
+      { label: "Backend", value: "Firebase Auth / Firestore / Storage" },
+      { label: "Release", value: "Live on Apple App Store" }
     ],
     architecture: [
       "SproutAIChain.swift — LCEL-style chain with Hinglish parsing, Dish-to-List, and Vision scanning.",
@@ -32,14 +41,29 @@ const PROJECTS = [
   {
     id: "matchday",
     index: "02",
-    featured: false,
+    featured: true,
+    theme: "dark",
     categories: ["ios", "ai"],
+    categoryLabel: "iOS • Sports Data • Conversational AI",
     status: "Live on App Store",
     isLive: true,
-    title: "Matchday : One Click Score — Football Scores & AI Analyst",
+    tagline: "Live Football Scores & Conversational AI Analyst",
+    title: "Matchday : One Click Score",
     summary:
-      "Native SwiftUI iOS football companion featuring a 9-day matchweek strip, stadium-ticket match cards, live events/stats/lineups/H2H, world league standings, interactive tactical pitch formations (4-3-3, 4-2-3-1, 3-5-2), local watchlist, and a conversational LangChain-style AI Match Analyst (Gemini & OpenAI) with win probability bars.",
+      "High-contrast native SwiftUI football companion with a 9-day matchweek strip, stadium-ticket match cards, interactive tactical pitch formations, world league standings, and a conversational AI Match Analyst with win probability bars.",
     stack: ["Swift", "SwiftUI", "@Observable", "LangChain Pipeline", "Gemini & OpenAI", "SportAPI", "App Store Connect"],
+    keyFeatures: [
+      "Ask AI anything about any fixture — win probabilities, H2H form, injury context & follow-up chips",
+      "Interactive tactical pitch formations (4-3-3, 4-2-3-1, 3-5-2) with live events, stats & player drill-downs",
+      "Parallel REST fetching, in-memory caching, 9-day matchweek strip & persistent local watchlist"
+    ],
+    pipeline: "Match Context + Query → PromptTemplate → Gemini | OpenAI → JsonOutputParser → UI",
+    highlights: [
+      { label: "UI System", value: "Dark Stadium Theme + Acid Lime" },
+      { label: "AI Mode", value: "Conversational Match Analyst" },
+      { label: "Data Layer", value: "Parallel REST + Memory Cache" },
+      { label: "Release", value: "v1.0 Live • v1.1 AI Update" }
+    ],
     architecture: [
       "MatchdayAIChain.swift — PromptTemplate → ChatModel (Gemini | OpenAI) → JsonOutputParser pipeline for open-ended match Q&A and win probability estimates.",
       "MatchdayAIView.swift — Conversational dark-mode AI chat with match context chips, follow-up suggestions, and visual win probability bars.",
@@ -144,45 +168,48 @@ function renderProjects(filter = "all") {
 
   grid.innerHTML = list
     .map((p) => {
-      const wideClass = p.featured && filter === "all" ? "featured-wide" : "";
+      const themeClass = p.theme === "dark" ? "theme-dark" : "theme-light";
       const tags = p.stack.map((t) => `<span class="tech-tag">${t}</span>`).join("");
+      const features = (p.keyFeatures || [])
+        .map((f) => `<li>${f}</li>`)
+        .join("");
+      const highlights = (p.highlights || [])
+        .map((h) => `<div class="case-spec-item"><span>${h.label}</span><strong>${h.value}</strong></div>`)
+        .join("");
       const liveBtn = p.link
-        ? `<a href="${p.link}" target="_blank" rel="noopener" class="btn btn-accent btn-sm">${p.linkLabel}</a>`
-        : "";
-      const specBtn = `<button onclick="openProjectSpec('${p.id}')" class="btn btn-outline btn-sm">Inspect Architecture →</button>`;
-
-      if (wideClass) {
-        const highlights = (p.highlights || [])
-          .map((h) => `<div class="highlight-item"><span>${h.label}</span><strong>${h.value}</strong></div>`)
-          .join("");
-        return `
-        <article class="proj-card featured-wide">
-          <div>
-            <div class="proj-meta-top">
-              <span class="proj-index">PROJECT ${p.index}</span>
-              <span class="proj-status ${p.isLive ? "live" : ""}">● ${p.status}</span>
-            </div>
-            <h3 class="proj-title">${p.title}</h3>
-            <p class="proj-desc">${p.summary}</p>
-            <div class="tag-row">${tags}</div>
-            <div class="proj-actions">${liveBtn}${specBtn}</div>
-          </div>
-          <div class="proj-highlight-box">${highlights}</div>
-        </article>`;
-      }
+        ? `<a href="${p.link}" target="_blank" rel="noopener" class="btn btn-accent">${p.linkLabel}</a>`
+        : `<span class="appstore-badge-note"> Available on App Store</span>`;
+      const specBtn = `<button onclick="openProjectSpec('${p.id}')" class="btn case-spec-btn">Inspect Architecture →</button>`;
 
       return `
-      <article class="proj-card">
-        <div>
-          <div class="proj-meta-top">
-            <span class="proj-index">PROJECT ${p.index}</span>
+      <article class="case-study-card ${themeClass}">
+        <div class="case-study-left">
+          <div class="case-meta-top">
+            <div class="case-id-wrap">
+              <span class="case-index">${p.index}</span>
+              <span class="case-cat">${p.categoryLabel}</span>
+            </div>
             <span class="proj-status ${p.isLive ? "live" : ""}">● ${p.status}</span>
           </div>
-          <h3 class="proj-title">${p.title}</h3>
-          <p class="proj-desc">${p.summary}</p>
+
+          <div class="case-tagline">${p.tagline}</div>
+          <h3 class="case-title">${p.title}</h3>
+          <p class="case-desc">${p.summary}</p>
+
+          <ul class="case-feature-list">${features}</ul>
+
           <div class="tag-row">${tags}</div>
+          <div class="proj-actions">${liveBtn}${specBtn}</div>
         </div>
-        <div class="proj-actions">${liveBtn}${specBtn}</div>
+
+        <div class="case-study-right">
+          <div class="case-panel-label">Engineering Spec Sheet</div>
+          <div class="case-spec-list">${highlights}</div>
+          <div class="case-pipeline-box">
+            <span class="case-pipeline-kicker">Data &amp; AI Pipeline</span>
+            <code class="case-pipeline-flow">${p.pipeline}</code>
+          </div>
+        </div>
       </article>`;
     })
     .join("");
