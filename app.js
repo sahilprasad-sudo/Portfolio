@@ -30,8 +30,26 @@ const PROJECTS = [
     ]
   },
   {
-    id: "gotrip",
+    id: "matchday",
     index: "02",
+    featured: false,
+    categories: ["ios", "ai"],
+    status: "Live on App Store",
+    isLive: true,
+    title: "Matchday : One Click Score — Football Scores & AI Analyst",
+    summary:
+      "Native SwiftUI iOS football companion featuring a 9-day matchweek strip, stadium-ticket match cards, live events/stats/lineups/H2H, world league standings, interactive tactical pitch formations (4-3-3, 4-2-3-1, 3-5-2), local watchlist, and a conversational LangChain-style AI Match Analyst (Gemini & OpenAI) with win probability bars.",
+    stack: ["Swift", "SwiftUI", "@Observable", "LangChain Pipeline", "Gemini & OpenAI", "SportAPI", "App Store Connect"],
+    architecture: [
+      "MatchdayAIChain.swift — PromptTemplate → ChatModel (Gemini | OpenAI) → JsonOutputParser pipeline for open-ended match Q&A and win probability estimates.",
+      "MatchdayAIView.swift — Conversational dark-mode AI chat with match context chips, follow-up suggestions, and visual win probability bars.",
+      "FixtureStore.swift & FixtureService.swift — @Observable state, memory caching, parallel REST fetching, and local watchlist persistence.",
+      "MatchDetailView.swift & PitchTacticsView.swift — Events, H2H, stats, lineups, team/player drill-downs, and interactive tactical pitch."
+    ]
+  },
+  {
+    id: "gotrip",
+    index: "03",
     featured: false,
     categories: ["ios"],
     status: "Live on App Store",
@@ -49,7 +67,7 @@ const PROJECTS = [
   },
   {
     id: "crypto",
-    index: "03",
+    index: "04",
     featured: false,
     categories: ["ios"],
     status: "iOS Flagship",
@@ -62,39 +80,6 @@ const PROJECTS = [
       "HomeViewModel.swift — 5-way Publishers.CombineLatest4 pipeline for zero-latency search, sort, and watchlist.",
       "GoldRushPortfolioService.swift — Parallel multi-chain balance aggregation via Publishers.MergeMany with 20-min TTL cache.",
       "VDATaxViewModel.swift — Statutory Sec 115BBH & Sec 194S calculations with isolated loss pools and Buy Time Notes."
-    ]
-  },
-  {
-    id: "space",
-    index: "04",
-    featured: false,
-    categories: ["web"],
-    status: "Full-Stack Web",
-    isLive: false,
-    title: "Space — Full-Stack Auth, Notes API & React SPA",
-    summary:
-      "Multi-service backend and React architecture implementing JWT access/refresh token rotation, bcryptjs password hashing, Mongoose/MongoDB CRUD pipelines, Multer file uploads, React Router data loaders, and API interceptors.",
-    stack: ["React", "Node.js", "Express 5", "MongoDB", "Mongoose", "JWT & bcryptjs", "Multer"],
-    architecture: [
-      "Auth Modules — Access & refresh token flows with jsonwebtoken, bcryptjs, and cookie-parser.",
-      "Backend API — Express 5 REST services with MongoDB/Mongoose persistence and Multer upload handling.",
-      "React Frontend — Context + useEffect, React Router dynamic & data routing, API interceptors, and memoization."
-    ]
-  },
-  {
-    id: "index-script",
-    index: "05",
-    featured: false,
-    categories: ["web"],
-    status: "Frontend Suite",
-    isLive: false,
-    title: "React 19, Tailwind v4 & Interactive DOM Suite",
-    summary:
-      "Modern frontend engineering projects built with React 19, Vite, Tailwind CSS v4, and React Hook Form validation, paired with vanilla JavaScript DOM modules covering event delegation, LocalStorage state, and e-commerce flows.",
-    stack: ["React 19", "Vite", "Tailwind CSS v4", "React Hook Form", "JavaScript (ES6+)", "HTML5 & CSS3"],
-    architecture: [
-      "RHF-Validation — Production-style form validation using React Hook Form, Tailwind CSS v4, and Vite.",
-      "DOM & JS Core — Event delegation, LocalStorage persistence, and interactive e-commerce UI modules."
     ]
   }
 ];
