@@ -709,15 +709,27 @@ body {
   transform: translateY(-1px);
 }
 
-.theme-dark .case-spec-btn {
+.theme-dark .btn-accent {
   background: #c8ff00;
   color: #0b0d09;
   border-color: #c8ff00;
 }
 
-.theme-dark .case-spec-btn:hover {
+.theme-dark .btn-accent:hover {
   background: #d8ff42;
   border-color: #d8ff42;
+}
+
+.theme-dark .case-spec-btn {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f6f4ef;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.theme-dark .case-spec-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: #c8ff00;
+  color: #c8ff00;
 }
 
 .case-study-right {

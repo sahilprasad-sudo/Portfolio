@@ -52,6 +52,8 @@ const PROJECTS = [
     summary:
       "High-contrast native SwiftUI football companion with a 9-day matchweek strip, stadium-ticket match cards, interactive tactical pitch formations, world league standings, and a conversational AI Match Analyst with win probability bars.",
     stack: ["Swift", "SwiftUI", "@Observable", "LangChain Pipeline", "Gemini & OpenAI", "SportAPI", "App Store Connect"],
+    link: "https://apps.apple.com/us/app/matchday-one-click-score/id6851380205",
+    linkLabel: "View on App Store ↗",
     keyFeatures: [
       "Ask AI anything about any fixture — win probabilities, H2H form, injury context & follow-up chips",
       "Interactive tactical pitch formations (4-3-3, 4-2-3-1, 3-5-2) with live events, stats & player drill-downs",
