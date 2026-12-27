@@ -14,3 +14,7 @@ Guidelines for keeping `index.html`, `styles.css`, and `app.js` cohesive and mai
 - Maintain readable color contrast for body text and muted captions.
 - Support keyboard navigation and visible focus outlines.
 - Provide descriptive `alt` text for project screenshots and icons.
+
+## Typography
+
+Keep heading scale consistent across sections and verify line lengths stay comfortable to read on wide desktop monitors.
