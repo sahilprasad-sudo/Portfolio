@@ -1,251 +1,418 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sahil Prasad — iOS &amp; Full-Stack Engineer</title>
-  <meta name="description" content="Portfolio of Sahil Prasad — Final-Year Undergrad at Maharshi Dayanand University, iOS Developer (SproutUp &amp; Matchday on App Store) &amp; GenAI Engineer." />
+  <title>Sahil Prasad — SDE &amp; iOS Developer</title>
+  <meta name="description" content="Portfolio of Sahil Prasad — Final-year B.Tech CSE student and App Store-published iOS Developer with 2 live SwiftUI apps (SproutUp &amp; Matchday), Generative AI pipelines, Open Source contributions, and 500+ Java DSA problems solved." />
+  <meta property="og:title" content="Sahil Prasad — SDE &amp; iOS Developer" />
+  <meta property="og:description" content="App Store-published iOS Developer shipping native SwiftUI apps, Gemini/OpenAI pipelines, Firebase backends, and open-source SwiftUI fixes." />
+  <meta property="og:url" content="https://sahilprasad.in" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("sp-theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a href="#about" class="brand-mark">
-        <span class="brand-monogram">SP</span>
-        <span>Sahil Prasad</span>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <span class="brand-name">Sahil Prasad</span>
       </a>
 
-      <ul class="nav-menu">
-        <li><a href="#about" class="active">01. About Me</a></li>
-        <li><a href="#projects">02. Projects</a></li>
-        <li><a href="#skills">03. Skills</a></li>
-        <li><a href="#contact">04. Contact</a></li>
-      </ul>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#open-source" data-nav="open-source">Open Source</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#background" data-nav="background">DSA &amp; Education</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
 
-      <div class="nav-actions">
-        <a href="mailto:notsahilprasad@gmail.com" class="btn btn-outline btn-sm">notsahilprasad@gmail.com</a>
-        <a href="#contact" class="btn btn-ink btn-sm">Get in Touch</a>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Get in Touch</a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#open-source">Open Source</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">DSA &amp; Education</a>
+      <a href="#contact">Contact</a>
+      <div class="mobile-drawer-links">
+        <a href="https://github.com/sahilprasad-sudo" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://leetcode.com/u/BIjHoWXEmC" target="_blank" rel="noopener">LeetCode ↗</a>
       </div>
     </div>
   </header>
 
-  <main class="page-wrap">
-    <section class="editorial-section about-section" id="about">
-      <div class="section-kicker">01 / About Me</div>
+  <main id="top" class="container">
 
-      <div class="about-grid">
-        <div>
-          <div class="status-tag">
-            <span class="status-dot"></span>
-            Final-Year Undergrad • Maharshi Dayanand University
+    <!-- HERO -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>SDE &amp; iOS Developer &middot; Haryana, India</span>
           </div>
 
-          <h1 class="hero-headline">
-            Building <span class="serif-italic">native iOS</span> apps &amp; resilient web systems.
+          <h1 id="hero-title" class="hero-title">
+            Shipping <span class="serif-accent">native iOS</span> apps &amp; applied AI systems.
           </h1>
 
-          <p class="about-bio">
-            I’m <strong>Sahil Prasad</strong>, a final-year undergraduate at <strong>Maharshi Dayanand University</strong> and a published iOS developer on the Apple App Store (<strong>SproutUp</strong> &amp; <strong>Matchday</strong>). I enjoy shipping end-to-end native iOS apps with SwiftUI, <strong>Firebase</strong> cloud backends, and <strong>Generative AI</strong> pipelines alongside algorithmic problem-solving in <strong>Java</strong>.
+          <p class="hero-summary">
+            Final-year B.Tech CSE student and App Store–published iOS Developer with <strong>2 live SwiftUI apps</strong> shipped end-to-end. Focused on native mobile architecture, Generative AI pipelines (Gemini, OpenAI), Firebase backends, and Java DSA.
           </p>
 
-          <div class="about-cta-row">
-            <a href="#projects" class="btn btn-accent">Explore My Projects ↓</a>
-            <a href="https://apps.apple.com/us/app/sproutup/id6834938763" target="_blank" rel="noopener" class="btn btn-outline">SproutUp (App Store) ↗</a>
-            <a href="https://apps.apple.com/us/app/matchday-one-click-score/id6851380205" target="_blank" rel="noopener" class="btn btn-outline">Matchday (App Store) ↗</a>
-            <a href="https://leetcode.com/u/BIjHoWXEmC/" target="_blank" rel="noopener" class="btn btn-outline">LeetCode ↗</a>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-accent">Explore Projects <span aria-hidden="true">↓</span></a>
+            <a href="https://github.com/sahilprasad-sudo" target="_blank" rel="noopener" class="btn btn-outline">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://leetcode.com/u/BIjHoWXEmC" target="_blank" rel="noopener" class="btn btn-outline">LeetCode <span aria-hidden="true">↗</span></a>
           </div>
 
-          <div class="stat-strip">
-            <div class="stat-cell">
-              <div class="stat-num">2 Apps</div>
-              <div class="stat-label">Live on Apple App Store</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-num">2</div>
-              <div class="stat-label">Shipped iOS &amp; AI Projects</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-num">Firebase</div>
-              <div class="stat-label">Auth, Firestore &amp; Storage</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-num">Java DSA</div>
-              <div class="stat-label">Active LeetCode Solver</div>
-            </div>
+          <div class="hero-store-links">
+            <span class="store-links-label">Live on App Store:</span>
+            <a href="https://apps.apple.com/us/app/sproutup/id6834938763" target="_blank" rel="noopener" class="inline-chip">SproutUp ↗</a>
+            <a href="https://apps.apple.com/us/app/matchday-one-click-score/id6851380205" target="_blank" rel="noopener" class="inline-chip">Matchday ↗</a>
           </div>
         </div>
 
-        <aside class="dossier-card">
-          <div class="dossier-header">
-            <span class="dossier-title">Developer Dossier</span>
-            <span class="dossier-badge">2026 Edition</span>
+        <aside class="profile-card" aria-label="Quick profile facts">
+          <div class="profile-card-head">
+            <span class="mono-label">Developer Profile</span>
+            <span class="badge-subtle">Class of 2027</span>
           </div>
-          <div class="dossier-rows">
-            <div class="dossier-row">
-              <span class="dossier-key">Name</span>
-              <span class="dossier-val">Sahil Prasad</span>
+
+          <dl class="profile-facts">
+            <div class="fact-row">
+              <dt>Role Focus</dt>
+              <dd>SDE &amp; iOS Developer</dd>
             </div>
-            <div class="dossier-row">
-              <span class="dossier-key">Education</span>
-              <span class="dossier-val">Maharshi Dayanand University (Final Year)</span>
+            <div class="fact-row">
+              <dt>Education</dt>
+              <dd>B.Tech CSE, Maharshi Dayanand University<span class="fact-sub">2023 – 2027 &middot; CGPA 7.2 / 10</span></dd>
             </div>
-            <div class="dossier-row">
-              <span class="dossier-key">Primary Focus</span>
-              <span class="dossier-val">iOS (Swift / SwiftUI), Full-Stack Web &amp; GenAI</span>
+            <div class="fact-row">
+              <dt>Core Stack</dt>
+              <dd>SwiftUI, @Observable, Firebase, Gemini, OpenAI, Java</dd>
             </div>
-            <div class="dossier-row">
-              <span class="dossier-key">Published Apps</span>
-              <span class="dossier-val">SproutUp &amp; Matchday (App Store)</span>
+            <div class="fact-row">
+              <dt>Open Source</dt>
+              <dd>IceCubesApp (2 PRs under review)</dd>
             </div>
-            <div class="dossier-row">
-              <span class="dossier-key">Direct Contact</span>
-              <span class="dossier-val"><a href="#contact">Email, Phone &amp; LeetCode ↓</a></span>
+            <div class="fact-row">
+              <dt>Email</dt>
+              <dd class="fact-copy-row">
+                <a href="mailto:notsahilprasad@gmail.com">notsahilprasad@gmail.com</a>
+                <button type="button" class="copy-mini" onclick="copyText('notsahilprasad@gmail.com', 'Email')">Copy</button>
+              </dd>
             </div>
-          </div>
+          </dl>
         </aside>
       </div>
+
+      <div class="metrics-strip" role="list" aria-label="Key achievements">
+        <div class="metric-item" role="listitem">
+          <div class="metric-value">2 Apps</div>
+          <div class="metric-label">Live on Apple App Store (end-to-end SwiftUI)</div>
+        </div>
+        <div class="metric-item" role="listitem">
+          <div class="metric-value">500+</div>
+          <div class="metric-label">Java DSA problems across LeetCode, Codeforces &amp; CodeChef</div>
+        </div>
+        <div class="metric-item" role="listitem">
+          <div class="metric-value">~2,000</div>
+          <div class="metric-label">LeetCode rating (~5,000 contest rank)</div>
+        </div>
+        <div class="metric-item" role="listitem">
+          <div class="metric-value">2 PRs</div>
+          <div class="metric-label">Open-source contributions to IceCubesApp</div>
+        </div>
+      </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 4: PROJECTS SHOWCASE & EXPANDABLE FUTURE PROJECT SLOTS
-         ====================================================================== -->
-    <section class="editorial-section projects-spotlight" id="projects">
-      <div class="section-kicker">02 / Flagship Case Studies</div>
-      <div class="section-heading-row">
-        <h2 class="section-heading">Featured <em>Projects.</em></h2>
-        <p class="section-lead">
-          Two solo-engineered, App Store–published native iOS applications built end-to-end with SwiftUI, real-time cloud/REST data, and production Generative AI pipelines.
+    <!-- PUBLISHED PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">01 &middot; Published Projects</p>
+          <h2 id="projects-heading" class="section-title">Featured <span class="serif-accent">Apps.</span></h2>
+        </div>
+        <p class="section-desc">
+          Two native SwiftUI applications published on the Apple App Store, pairing clean `@Observable` state architecture with production Gemini &amp; OpenAI pipelines.
         </p>
       </div>
 
-      <div class="section-proof-strip">
-        <div class="proof-pill"><strong>2</strong> Live App Store Releases</div>
-        <div class="proof-pill"><strong>SwiftUI</strong> + @Observable</div>
-        <div class="proof-pill"><strong>Gemini &amp; OpenAI</strong> Pipelines</div>
-        <div class="proof-pill"><strong>End-to-End</strong> Solo Engineering</div>
+      <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (2)</button>
+        <button type="button" class="filter-btn" data-filter="ios" role="tab" aria-selected="false">SwiftUI &amp; iOS</button>
+        <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Generative AI</button>
+        <button type="button" class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Firebase &amp; Cloud</button>
       </div>
 
-      <div class="filter-pills" id="projectFilters">
-        <button class="filter-pill active" data-filter="all" onclick="filterProjects('all')">All Projects (2)</button>
-        <button class="filter-pill" data-filter="ios" onclick="filterProjects('ios')">iOS &amp; App Store</button>
-        <button class="filter-pill" data-filter="ai" onclick="filterProjects('ai')">Generative AI &amp; Firebase</button>
-      </div>
-
-      <div class="projects-showcase" id="projectsGrid"></div>
+      <div class="projects-list" id="projectsList"></div>
     </section>
 
-    <section class="editorial-section" id="skills">
-      <div class="section-kicker">03 / Capabilities</div>
-      <div class="section-heading-row">
-        <h2 class="section-heading">Technical <em>Skills.</em></h2>
-        <p class="section-lead">
-          Core languages, frameworks, cloud platforms, and computer science fundamentals applied across my projects.
+    <!-- OPEN SOURCE -->
+    <section id="open-source" class="section" aria-labelledby="oss-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">02 &middot; Open Source</p>
+          <h2 id="oss-heading" class="section-title">Community <span class="serif-accent">Contributions.</span></h2>
+        </div>
+        <p class="section-desc">
+          Bug fixes and accessibility improvements submitted to an actively maintained open-source SwiftUI codebase.
         </p>
       </div>
 
-      <div class="filter-pills" id="skillFilters">
-        <button class="filter-pill active" data-cat="all" onclick="filterSkills('all')">All Skills</button>
-        <button class="filter-pill" data-cat="ios" onclick="filterSkills('ios')">iOS &amp; App Store</button>
-        <button class="filter-pill" data-cat="backend" onclick="filterSkills('backend')">Firebase &amp; Backend</button>
-        <button class="filter-pill" data-cat="web" onclick="filterSkills('web')">React, JS, HTML &amp; CSS</button>
-        <button class="filter-pill" data-cat="cs" onclick="filterSkills('cs')">DSA &amp; System Design</button>
-        <button class="filter-pill" data-cat="ai" onclick="filterSkills('ai')">Generative AI &amp; Python</button>
-        <button class="filter-pill" data-cat="tools" onclick="filterSkills('tools')">Git &amp; GitHub</button>
-      </div>
-
-      <div class="skills-grid" id="skillsGrid"></div>
-    </section>
-
-    <section class="editorial-section" id="contact">
-      <div class="section-kicker">04 / Connect</div>
-      <div class="section-heading-row">
-        <h2 class="section-heading">Let’s <em>Work Together.</em></h2>
-        <p class="section-lead">
-          Open to iOS Developer, Software Engineering, and Full-Stack roles or product collaborations.
-        </p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-cards">
-            <div class="contact-item-card">
-              <div class="contact-meta">
-                <span class="contact-label">Full Name &amp; Role</span>
-                <span class="contact-value">Sahil Prasad — iOS Developer</span>
-              </div>
-              <span style="font-size:1.3rem;"></span>
+      <article class="oss-feature-card">
+        <div class="oss-header">
+          <div>
+            <div class="oss-title-row">
+              <h3 class="oss-repo-name">IceCubesApp</h3>
+              <span class="status-pill status-review">Pull requests under review</span>
             </div>
-
-            <div class="contact-item-card">
-              <div class="contact-meta">
-                <span class="contact-label">Email Address</span>
-                <a href="mailto:notsahilprasad@gmail.com" class="contact-value">notsahilprasad@gmail.com</a>
-              </div>
-              <div style="display:flex;gap:8px;">
-                <button onclick="copyTextWithToast('notsahilprasad@gmail.com', 'Email')" class="btn-pill btn-glass btn-sm">Copy</button>
-                <a href="mailto:notsahilprasad@gmail.com" class="btn-pill btn-primary btn-sm">Email ↗</a>
-              </div>
-            </div>
-
-            <div class="contact-item-card">
-              <div class="contact-meta">
-                <span class="contact-label">Phone Number</span>
-                <a href="tel:9102513457" class="contact-value">+91 9102513457</a>
-              </div>
-              <div style="display:flex;gap:8px;">
-                <button onclick="copyTextWithToast('9102513457', 'Phone Number')" class="btn-pill btn-glass btn-sm">Copy</button>
-                <a href="tel:9102513457" class="btn-pill btn-primary btn-sm">Call ↗</a>
-              </div>
-            </div>
+            <p class="oss-subtitle">Open-source SwiftUI Mastodon client</p>
+          </div>
+          <a href="https://github.com/sahilprasad-sudo" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View GitHub Profile ↗</a>
         </div>
 
-        <div class="contact-form-card">
-          <h3 style="font-size:1.25rem;font-weight:800;margin-bottom:6px;">Send a Direct Message</h3>
-          <p style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:18px;">
-            Composes an email directly to <strong>Sahil Prasad</strong>.
+        <div class="pr-grid">
+          <div class="pr-card">
+            <div class="pr-meta">
+              <span class="pr-badge">PR #2569</span>
+              <span class="pr-type">Bug Fix</span>
+            </div>
+            <h4 class="pr-title">Hashtag Participant Count Accuracy</h4>
+            <p class="pr-desc">Fixed incorrect hashtag participant counts aggregated across multiple days.</p>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-meta">
+              <span class="pr-badge">PR #2570</span>
+              <span class="pr-type">Feature &amp; Accessibility</span>
+            </div>
+            <h4 class="pr-title">Optional ALT-Text Caption Setting</h4>
+            <p class="pr-desc">Built an optional ALT-text caption setting and revised the implementation after maintainer review feedback.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">03 &middot; Technical Skills</p>
+          <h2 id="skills-heading" class="section-title">Engineering <span class="serif-accent">Toolkit.</span></h2>
+        </div>
+        <p class="section-desc">
+          Languages, Apple frameworks, AI pipelines, cloud services, and release tools used across shipped apps and coursework.
+        </p>
+      </div>
+
+      <div class="skills-bento" id="skillsBento"></div>
+    </section>
+
+    <!-- PROBLEM SOLVING & EDUCATION -->
+    <section id="background" class="section" aria-labelledby="background-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">04 &middot; Problem Solving &amp; Education</p>
+          <h2 id="background-heading" class="section-title">Foundations &amp; <span class="serif-accent">Rigor.</span></h2>
+        </div>
+        <p class="section-desc">
+          Consistent algorithmic practice in Java paired with core computer science fundamentals.
+        </p>
+      </div>
+
+      <div class="dual-grid">
+        <article class="info-card">
+          <div class="info-card-head">
+            <span class="mono-label">Problem Solving &amp; Release Engineering</span>
+            <a href="https://leetcode.com/u/BIjHoWXEmC" target="_blank" rel="noopener" class="text-link">LeetCode ↗</a>
+          </div>
+
+          <div class="dsa-stats-row">
+            <div class="dsa-stat">
+              <strong>500+</strong>
+              <span>DSA Problems (Java)</span>
+            </div>
+            <div class="dsa-stat">
+              <strong>~2,000</strong>
+              <span>LeetCode Rating</span>
+            </div>
+            <div class="dsa-stat">
+              <strong>~5,000</strong>
+              <span>Contest Rank</span>
+            </div>
+          </div>
+
+          <p class="info-body">
+            Practicing data structures and algorithms in <strong>Java</strong> across <strong>LeetCode</strong>, <strong>Codeforces</strong>, and <strong>CodeChef</strong>.
           </p>
-          <form onsubmit="submitContactForm(event)">
-            <div class="input-group">
-              <label for="senderName">Your Name / Organization</label>
-              <input type="text" id="senderName" placeholder="e.g. Hiring Team / Founder" required />
-            </div>
-            <div class="input-group">
-              <label for="senderSubject">Subject</label>
-              <input type="text" id="senderSubject" placeholder="iOS / Software Engineer Opportunity" required />
-            </div>
-            <div class="input-group">
-              <label for="senderMessage">Message</label>
-              <textarea id="senderMessage" rows="4" placeholder="Hi Sahil, I checked out your portfolio..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-ink" style="width:100%;">Compose Email ↗</button>
-          </form>
-        </div>
+
+          <div class="chip-wrap">
+            <span class="chip">Arrays &amp; Hashing</span>
+            <span class="chip">Sliding Window</span>
+            <span class="chip">Binary Search</span>
+            <span class="chip">Trees / BSTs / Tries</span>
+            <span class="chip">Heaps</span>
+            <span class="chip">Backtracking</span>
+            <span class="chip">Dynamic Programming</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-head">
+            <span class="mono-label">Education</span>
+            <span class="badge-subtle">2023 – 2027</span>
+          </div>
+
+          <h3 class="edu-school">Maharshi Dayanand University</h3>
+          <p class="edu-degree">B.Tech in Computer Science &amp; Engineering</p>
+          <p class="edu-meta">Haryana, India &middot; <strong>CGPA: 7.2 / 10</strong></p>
+
+          <div class="sub-label">Relevant Coursework</div>
+          <div class="chip-wrap">
+            <span class="chip">DSA (Java)</span>
+            <span class="chip">OOP</span>
+            <span class="chip">DBMS &amp; SQL</span>
+            <span class="chip">Operating Systems</span>
+            <span class="chip">Computer Networks</span>
+            <span class="chip">System Design</span>
+          </div>
+        </article>
       </div>
     </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-last" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">05 &middot; Contact</p>
+          <h2 id="contact-heading" class="section-title">Let’s <span class="serif-accent">Connect.</span></h2>
+        </div>
+        <p class="section-desc">
+          Open to SDE, iOS Developer, and mobile engineering roles or product collaborations.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-channels">
+          <div class="channel-card">
+            <div class="channel-info">
+              <span class="mono-label">Email</span>
+              <a href="mailto:notsahilprasad@gmail.com" class="channel-val">notsahilprasad@gmail.com</a>
+            </div>
+            <div class="channel-actions">
+              <button type="button" class="btn btn-outline btn-sm" onclick="copyText('notsahilprasad@gmail.com', 'Email')">Copy</button>
+              <a href="mailto:notsahilprasad@gmail.com" class="btn btn-primary btn-sm">Send ↗</a>
+            </div>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-info">
+              <span class="mono-label">Phone</span>
+              <a href="tel:+919102513457" class="channel-val">+91 9102513457</a>
+            </div>
+            <div class="channel-actions">
+              <button type="button" class="btn btn-outline btn-sm" onclick="copyText('+91 9102513457', 'Phone')">Copy</button>
+              <a href="tel:+919102513457" class="btn btn-primary btn-sm">Call ↗</a>
+            </div>
+          </div>
+
+          <div class="channel-links-grid">
+            <a href="https://github.com/sahilprasad-sudo" target="_blank" rel="noopener" class="social-tile">
+              <span class="mono-label">GitHub</span>
+              <span class="social-handle">sahilprasad-sudo ↗</span>
+            </a>
+            <a href="https://leetcode.com/u/BIjHoWXEmC" target="_blank" rel="noopener" class="social-tile">
+              <span class="mono-label">LeetCode</span>
+              <span class="social-handle">BIjHoWXEmC ↗</span>
+            </a>
+            <a href="https://sahilprasad.in" target="_blank" rel="noopener" class="social-tile">
+              <span class="mono-label">Website</span>
+              <span class="social-handle">sahilprasad.in ↗</span>
+            </a>
+            <div class="social-tile social-tile-static">
+              <span class="mono-label">Location</span>
+              <span class="social-handle">Haryana, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="message-card" onsubmit="submitContactForm(event)">
+          <h3 class="message-title">Compose a Direct Email</h3>
+          <p class="message-sub">Opens your default mail app pre-filled to notsahilprasad@gmail.com.</p>
+
+          <div class="field">
+            <label for="senderName">Your Name / Team</label>
+            <input type="text" id="senderName" placeholder="e.g. Hiring Team at Acme" required />
+          </div>
+
+          <div class="field">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" placeholder="SDE / iOS Developer Role" required />
+          </div>
+
+          <div class="field">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" rows="4" placeholder="Hi Sahil, I saw your portfolio and..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent btn-block">Open Email Draft ↗</button>
+        </form>
+      </div>
+    </section>
+
   </main>
 
-  <div class="spec-modal-backdrop" id="specModalBackdrop" onclick="if(event.target === this) closeProjectSpec()">
-    <div class="spec-modal">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
-        <span class="section-kicker" style="margin-bottom:0;" id="modalKicker">Project Architecture</span>
-        <button onclick="closeProjectSpec()" class="btn btn-outline btn-sm">Close ✕</button>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2027 <strong>Sahil Prasad</strong> &middot; Haryana, India</p>
+      <div class="footer-links">
+        <a href="https://apps.apple.com/us/app/sproutup/id6834938763" target="_blank" rel="noopener">SproutUp</a>
+        <a href="https://apps.apple.com/us/app/matchday-one-click-score/id6851380205" target="_blank" rel="noopener">Matchday</a>
+        <a href="https://github.com/sahilprasad-sudo" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://leetcode.com/u/BIjHoWXEmC" target="_blank" rel="noopener">LeetCode</a>
+        <a href="mailto:notsahilprasad@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARCHITECTURE MODAL -->
+  <div class="modal-backdrop" id="specModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="mono-label" id="modalKicker">Architecture Specs</span>
+        <button type="button" class="btn btn-outline btn-sm" id="closeModalBtn" aria-label="Close modal">Close ✕</button>
       </div>
       <div id="modalBody"></div>
     </div>
   </div>
 
-  <div class="editorial-toast" id="editorialToast" role="status" aria-live="polite"></div>
-
-  <footer class="site-footer">
-    <p>
-      Designed &amp; Engineered for <strong>Sahil Prasad</strong> • Final-Year Undergrad, Maharshi Dayanand University •
-      <a href="https://leetcode.com/u/BIjHoWXEmC/" target="_blank" rel="noopener" style="color:var(--accent-cyan);text-decoration:none;">LeetCode</a> •
-      <a href="https://apps.apple.com/us/app/sproutup/id6834938763" target="_blank" rel="noopener" style="color:var(--accent-cyan);text-decoration:none;">SproutUp</a> •
-      <a href="https://apps.apple.com/us/app/matchday-one-click-score/id6851380205" target="_blank" rel="noopener" style="color:var(--accent-cyan);text-decoration:none;">Matchday</a> •
-      <a href="mailto:notsahilprasad@gmail.com" style="color:var(--accent-cyan);text-decoration:none;">notsahilprasad@gmail.com</a> •
-      <a href="tel:9102513457" style="color:var(--accent-cyan);text-decoration:none;">+91 9102513457</a>
-    </p>
-  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>
 </body>
